@@ -76,7 +76,7 @@ left.metric("Фільмів у вибірці", len(films))
 share = f"{films['has_tag'].mean():.2%}" if len(films) else "—"
 right.metric("Частка фільмів із тегами", share)
 
-data_tab, charts_tab = st.tabs(["Дані", "Графіки"])
+data_tab, charts_tab, review_tab = st.tabs(["Дані", "Графіки", "Аналіз відгуку"])
 
 with data_tab:
     if films.empty:
